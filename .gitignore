@@ -54,3 +54,5 @@
 .svn
 /*~
 /debugclient/*.o
+config.bat
+node_modules
