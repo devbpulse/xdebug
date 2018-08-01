@@ -54,3 +54,5 @@ tags
 /*~
 /debugclient/*.o
 /*.rej
+config.bat
+node_modules
